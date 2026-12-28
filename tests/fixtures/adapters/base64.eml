@@ -1,0 +1,11 @@
+From: Driver Dispatch <driver@example.test>
+To: Pat Dispatcher <pat@example.test>
+Subject: Load TEST-1003 picked up
+Message-ID: <b64-0003@example.test>
+Date: Wed, 07 Jan 2026 10:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+UGlja2VkIHVwIGxvYWQgVEVTVC0xMDAzIGF0IDA5OjQwLiBEcml2ZXIgc2F5cyB0cmFmZmljIGlz
+IGxpZ2h0LgoKPiBRdW90ZWQgZWFybGllciBub3RlOiBwaWNrdXAgd2FzIDA5OjAwLgo=

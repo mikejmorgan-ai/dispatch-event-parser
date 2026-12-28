@@ -1,0 +1,16 @@
+From: Receiver Dock <receiving@example.test>
+To: Pat Dispatcher <pat@example.test>
+Subject: Delivery confirmation TEST-1004
+Message-ID: <html-0004@example.test>
+Date: Thu, 08 Jan 2026 16:45:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><head><style>p { color: red; }</style></head><body>
+<p>Delivered &amp; signed at 4:40pm. POD attached.</p>
+<p>Gate code: 4411&nbsp;*</p>
+<p>Receiver&rsquo;s dock is closed now.</p>
+<p>Sent from my iPhone</p>
+<div class="gmail_quote"><blockquote><p>Was it delivered?</p></blockquote></div>
+</body></html>

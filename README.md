@@ -16,6 +16,31 @@ npm test
 
 Draft event list: [docs/EVENTS.md](docs/EVENTS.md).
 
+## Input adapters
+
+`src/adapters/` turns raw inbound messages into the parser input shape
+`{ text, source, raw_ref, received_at }`.
+
+```js
+import { readFileSync } from "node:fs";
+import { fromEml, fromTwilioWebhook } from "./src/adapters/index.js";
+
+const email = fromEml(readFileSync("message.eml"));
+// { text, source: "email", raw_ref: "<Message-ID>", received_at: "2026-01-05T14:02:00.000Z" }
+
+const sms = fromTwilioWebhook("MessageSid=SM...&Body=At+receiver%2C+no+doors.");
+// { text: "At receiver, no doors.", source: "sms", raw_ref: "SM...", received_at: "..." }
+```
+
+`fromEml` decodes multipart (including nested), quoted-printable, base64 and HTML-only
+bodies, prefers `text/plain` over `text/html`, and strips quoted replies and signatures.
+`raw_ref` is the email `Message-ID`, or a `sha256:` content hash when that header is missing.
+
+`fromTwilioWebhook` accepts the raw `application/x-www-form-urlencoded` webhook body, a
+`URLSearchParams`, a plain object or a JSON string of Twilio fields, and uses `MessageSid`
+as `raw_ref`. `received_at` comes from `DateCreated` when present, otherwise the time the
+webhook is handled.
+
 ## Roadmap
 
 | Piece | Issue |
