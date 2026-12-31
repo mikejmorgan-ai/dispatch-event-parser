@@ -1,0 +1,25 @@
+From: Pat Dispatcher <pat@example.test>
+To: Dispatch Desk <dispatch@example.test>
+Subject: Load TEST-1001 update
+Message-ID: <alt-0001@example.test>
+Date: Mon, 05 Jan 2026 14:02:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-boundary-0001"
+
+This is a MIME preamble and must be ignored.
+--alt-boundary-0001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Loaded at shipper, rolling to Dallas =E2=80=94 ETA 4pm.
+--=20
+Pat
+Dispatch Desk
+--alt-boundary-0001
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>Loaded at shipper, rolling to Dallas &mdash; ETA 4pm.</p>
+<p>--<br>Pat<br>Dispatch Desk</p></body></html>
+--alt-boundary-0001--
+This is a MIME epilogue and must be ignored.

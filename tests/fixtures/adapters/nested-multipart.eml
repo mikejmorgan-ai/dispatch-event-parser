@@ -1,0 +1,34 @@
+From: Pat Dispatcher <pat@example.test>
+To: Broker <broker@example.test>
+Subject: TEST-1005 loaded
+Message-ID: <nested-0005@example.test>
+Date: Fri, 09 Jan 2026 07:15:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-boundary-0005"
+
+--mix-boundary-0005
+Content-Type: multipart/alternative; boundary="alt-boundary-0005"
+
+--alt-boundary-0005
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+TG9hZGVkIGF0IHNoaXBwZXIgYXQgMDc6MTAuCgpPbiBNb24sIDUgSmFuIDIwMjYgYXQgMDY6MDAs
+IEJyb2tlciA8YnJva2VyQGV4YW1wbGUudGVzdD4gd3JvdGU6Cj4gQW55IHVwZGF0ZT8K
+--alt-boundary-0005
+Content-Type: text/html; charset="utf-8"
+
+<p>HTML version that must not be chosen.</p>
+--alt-boundary-0005--
+--mix-boundary-0005
+Content-Type: text/plain; charset="utf-8"; name="notes.txt"
+Content-Disposition: attachment; filename="notes.txt"
+
+Attachment text that must be ignored.
+--mix-boundary-0005
+Content-Type: application/pdf; name="pod.pdf"
+Content-Disposition: attachment; filename="pod.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQgc3ludGhldGljIGF0dGFjaG1lbnQgcGxhY2Vob2xkZXI=
+--mix-boundary-0005--
