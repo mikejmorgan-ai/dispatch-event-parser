@@ -1,0 +1,9 @@
+{
+  "type": "eta_update",
+  "load_ref": "LOAD-45821",
+  "source": "sms",
+  "raw_ref": "sms-20241218-003",
+  "confidence": 0.9,
+  "eta": "2024-12-19T18:00:00-06:00",
+  "stop": 1
+}

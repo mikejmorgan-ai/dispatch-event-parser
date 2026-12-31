@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikejmorgan-ai/dispatch-event-parser/schema/event.schema.json",
+  "title": "DispatchEvent",
+  "description": "One structured event parsed from a shipment update email or SMS.",
+  "$defs": {
+    "location": {
+      "type": "object",
+      "required": ["city", "state"],
+      "properties": {
+        "city": { "type": "string", "minLength": 1 },
+        "state": { "type": "string", "pattern": "^[A-Z]{2}$" }
+      },
+      "additionalProperties": false
+    },
+    "common": {
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence"],
+      "properties": {
+        "load_ref": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "enum": ["email", "sms"] },
+        "raw_ref": { "type": "string", "minLength": 1 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "picked_up" },
+        "time": { "type": "string", "format": "date-time" },
+        "location": { "$ref": "#/$defs/location" }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "time", "location"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "delivered" },
+        "time": { "type": "string", "format": "date-time" },
+        "location": { "$ref": "#/$defs/location" },
+        "pod": { "type": "string", "minLength": 1 }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "time", "location", "pod"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "eta_update" },
+        "eta": { "type": "string", "format": "date-time" },
+        "stop": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "eta", "stop"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "delayed" },
+        "reason": { "type": "string", "minLength": 1 },
+        "new_eta": { "type": "string", "format": "date-time" }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "reason", "new_eta"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "detention_start" },
+        "time": { "type": "string", "format": "date-time" },
+        "stop": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "time", "stop"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "detention_end" },
+        "time": { "type": "string", "format": "date-time" },
+        "stop": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "time", "stop"],
+      "unevaluatedProperties": false
+    },
+    {
+      "allOf": [{ "$ref": "#/$defs/common" }],
+      "properties": {
+        "type": { "const": "exception" },
+        "kind": { "type": "string", "enum": ["breakdown", "refusal", "damage", "os_and_d", "other"] },
+        "detail": { "type": "string", "minLength": 1 }
+      },
+      "required": ["type", "load_ref", "source", "raw_ref", "confidence", "kind", "detail"],
+      "unevaluatedProperties": false
+    }
+  ]
+}

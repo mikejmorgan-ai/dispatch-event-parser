@@ -1,0 +1,9 @@
+{
+  "type": "detention_start",
+  "load_ref": "LOAD-45821",
+  "source": "sms",
+  "raw_ref": "sms-20241218-005",
+  "confidence": 0.9,
+  "time": "2024-12-18T10:00:00-06:00",
+  "stop": 1
+}

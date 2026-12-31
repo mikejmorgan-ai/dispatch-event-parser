@@ -1,0 +1,9 @@
+{
+  "type": "picked_up",
+  "load_ref": "PRO-882341",
+  "source": "email",
+  "raw_ref": "<msg-20241218-7a2b@fakemailserver.example>",
+  "confidence": 0.88,
+  "time": "2024-12-18T14:15:00-05:00",
+  "location": { "city": "Detroit", "state": "MI" }
+}

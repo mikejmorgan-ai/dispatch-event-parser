@@ -1,0 +1,9 @@
+{
+  "type": "detention_end",
+  "load_ref": "BOL-334455",
+  "source": "email",
+  "raw_ref": "<detention-end-334455@fakecarrier.example>",
+  "confidence": 0.87,
+  "time": "2024-12-19T17:15:00-05:00",
+  "stop": 2
+}

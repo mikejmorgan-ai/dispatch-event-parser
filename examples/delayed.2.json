@@ -1,0 +1,9 @@
+{
+  "type": "delayed",
+  "load_ref": "PRO-662211",
+  "source": "email",
+  "raw_ref": "<delay-report-662211@fakebroker.example>",
+  "confidence": 0.78,
+  "reason": "Driver ran out of hours, restart at TA in Amarillo",
+  "new_eta": "2024-12-22T07:00:00-06:00"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "exception",
+  "load_ref": "PO-55523",
+  "source": "email",
+  "raw_ref": "<exception-55523@fakebroker.example>",
+  "confidence": 0.8,
+  "kind": "damage",
+  "detail": "2 pallets of product wet from roof leak; customer refused partial delivery"
+}

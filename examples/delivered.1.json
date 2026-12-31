@@ -1,0 +1,10 @@
+{
+  "type": "delivered",
+  "load_ref": "LOAD-45821",
+  "source": "sms",
+  "raw_ref": "sms-20241219-002",
+  "confidence": 0.97,
+  "time": "2024-12-19T16:45:00-06:00",
+  "location": { "city": "Dallas", "state": "TX" },
+  "pod": "Signed by M. JOHNSON at receiver dock"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "delivered",
+  "load_ref": "BOL-991234",
+  "source": "email",
+  "raw_ref": "<delivery-confirm-991234@fakebroker.example>",
+  "confidence": 0.92,
+  "time": "2024-12-20T11:00:00-07:00",
+  "location": { "city": "Denver", "state": "CO" },
+  "pod": "Photo POD uploaded by driver"
+}

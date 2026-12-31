@@ -1,0 +1,9 @@
+{
+  "type": "delayed",
+  "load_ref": "LOAD-45821",
+  "source": "sms",
+  "raw_ref": "sms-20241218-004",
+  "confidence": 0.85,
+  "reason": "Traffic backup on I-55 near Memphis",
+  "new_eta": "2024-12-19T20:00:00-06:00"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "picked_up",
+  "load_ref": "LOAD-45821",
+  "source": "sms",
+  "raw_ref": "sms-20241218-001",
+  "confidence": 0.95,
+  "time": "2024-12-18T08:30:00-06:00",
+  "location": { "city": "Chicago", "state": "IL" }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "eta_update",
+  "load_ref": "PO-77832",
+  "source": "email",
+  "raw_ref": "<update-77832@fakecarrier.example>",
+  "confidence": 0.8,
+  "eta": "2024-12-21T09:30:00-05:00",
+  "stop": 2
+}

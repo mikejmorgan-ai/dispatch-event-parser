@@ -1,0 +1,9 @@
+{
+  "type": "exception",
+  "load_ref": "LOAD-77001",
+  "source": "sms",
+  "raw_ref": "sms-20241220-007",
+  "confidence": 0.75,
+  "kind": "breakdown",
+  "detail": "Front axle issue, waiting for roadside assist near mile marker 142 on I-40"
+}
